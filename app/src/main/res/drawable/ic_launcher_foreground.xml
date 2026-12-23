@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back tilted card -->
+    <path
+        android:fillColor="#FFEF4444"
+        android:fillAlpha="0.85"
+        android:pathData="M31,32 L63,27 C66.3,26.5 69.3,28.8 69.8,32.1 L75.2,68.2 C75.7,71.5 73.4,74.5 70.1,75 L38.1,80 C34.8,80.5 31.8,78.2 31.3,74.9 L25.9,38.8 C25.4,35.5 27.7,32.5 31,32 Z" />
+    <!-- Front photo card -->
+    <path
+        android:fillColor="#FF22C55E"
+        android:pathData="M39,28 L72,32 C75.3,32.4 77.7,35.4 77.3,38.7 L72.9,75.1 C72.5,78.4 69.5,80.8 66.2,80.4 L33.2,76.4 C29.9,76 27.5,73 27.9,69.7 L32.3,33.3 C32.7,30 35.7,27.6 39,28 Z" />
+    <!-- Mountain & sun glyph inside card -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M40,66 L50,53 L57,61 L62,55 L68,66 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M59,43 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+</vector>
